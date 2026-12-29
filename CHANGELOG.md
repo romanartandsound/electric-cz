@@ -1,3 +1,10 @@
+# v0.4.8
+- Required initial analytics choice in a native modal; both choices unlock all learning features.
+- Escape and backdrop do not dismiss the initial modal; prior choices remain valid.
+- Four-language instructions; existing analytics, counter and learning data retained.
+- Offline cache updated.
+- Suggested commit: Electric CZ v0.4.8 - Consent Dialog
+
 # v0.4.7
 - Aggregate rejection counter: empty POST only on transition to explicit refusal; no credentials, referrer or additional storage.
 - Four-language disclosure and Cloudflare privacy link.
