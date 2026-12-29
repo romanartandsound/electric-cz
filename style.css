@@ -18,3 +18,5 @@ select{font:inherit;color:var(--text);background:var(--bg);border:1px solid var(
 .alphabet{display:flex;flex-wrap:wrap;gap:4px;margin:12px 0}.alphabet button{min-width:30px;padding:5px 8px;font-size:13px}.alphabet button.active{background:var(--accent);color:var(--panel)}.alphabet button:disabled{opacity:.35;cursor:default}
 
 :root:not([data-theme="light"]) table th{color:#38BDF8;font-weight:700}
+
+#privacy-controls{margin:1rem 0}.privacy-panel{padding:1rem;border:1px solid currentColor;border-radius:12px;text-align:start}.privacy-panel p{line-height:1.5}.privacy-panel a{color:inherit;text-decoration:underline}.privacy-panel div{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.75rem}.privacy-panel button{flex:1}
