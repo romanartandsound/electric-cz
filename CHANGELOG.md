@@ -24,3 +24,6 @@
 - Lesson selection, language changes and stage completion events.
 - Updated offline cache; existing lessons and progress keys unchanged.
 - Suggested commit: Add consent-gated analytics to Electric CZ v0.4.6
+
+### v0.4.9 mobile layout fix
+- Keep both consent buttons visible; scroll privacy text independently. Refresh service worker cache.
