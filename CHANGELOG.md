@@ -1,3 +1,9 @@
+# v0.4.9
+- Initial mandatory cookie choice displayed in English, with explicit analytics cookie button labels and existing full privacy disclosure.
+- Subsequent cookie settings remain localized.
+- Offline cache updated; analytics, counter and learning functionality unchanged.
+- Suggested commit: Electric CZ v0.4.9 - English Cookie Dialog
+
 # v0.4.8
 - Required initial analytics choice in a native modal; both choices unlock all learning features.
 - Escape and backdrop do not dismiss the initial modal; prior choices remain valid.
