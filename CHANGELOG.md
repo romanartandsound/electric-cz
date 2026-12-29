@@ -1,3 +1,8 @@
+# v0.4.10
+- Responsive desktop layout at 1100 CSS pixels: six navigation tiles, two-column theory and vocabulary, wider schemes and progress grid.
+- Narrow layout, consent, analytics and learning storage retained.
+- Offline cache updated.
+
 # v0.4.9
 - Initial mandatory cookie choice displayed in English, with explicit analytics cookie button labels and existing full privacy disclosure.
 - Subsequent cookie settings remain localized.
