@@ -1,3 +1,7 @@
+# v0.5.0 — sync preview
+- Optional Google sign-in and Firestore progress union, local guest mode and account reset.
+- Live Firebase and cross-device testing required before production release.
+
 # v0.4.10
 - Responsive desktop layout at 1100 CSS pixels: six navigation tiles, two-column theory and vocabulary, wider schemes and progress grid.
 - Narrow layout, consent, analytics and learning storage retained.

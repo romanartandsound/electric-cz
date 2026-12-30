@@ -47,3 +47,5 @@ select{font:inherit;color:var(--text);background:var(--bg);border:1px solid var(
  .progress-layout p{margin:8px 0 2px}
  footer{margin-top:14px}
 }
+
+#account-sync{border:1px solid var(--line);border-radius:12px;padding:12px;margin:12px 0}#account-sync p{margin:0 0 8px;font-size:.9rem}#account-sync [role=status]{margin:8px 0 0;color:var(--muted)}
