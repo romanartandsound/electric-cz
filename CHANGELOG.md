@@ -1,3 +1,8 @@
+## v0.5.3
+- Compact desktop account button above language and theme controls; existing localized dialog reused.
+- Desktop footer information and cookies left, update check right.
+- Mobile layout unchanged.
+
 ## v0.5.2
 - Calculator navigation icon.
 - Accent-colored electrical symbols in theory.

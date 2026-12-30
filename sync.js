@@ -2,13 +2,11 @@
 (()=>{
 const root=document.getElementById('account-sync');
 const mobileButton=document.getElementById('mobile-account');
-const mobile=matchMedia('(max-width: 550px)');
 const accountDialog=document.createElement('dialog');accountDialog.className='ecz-dialog account-dialog';
 const closeAccount=document.createElement('button');closeAccount.type='button';closeAccount.className='ecz-cancel';closeAccount.onclick=()=>accountDialog.close();
 document.body.append(accountDialog);
-const anchor=document.createComment('account panel');root.before(anchor);
-function layoutAccount(){if(mobile.matches){mobileButton.hidden=false;accountDialog.append(root,closeAccount);}else{if(accountDialog.open)accountDialog.close();mobileButton.hidden=true;anchor.after(root);}}
-mobile.addEventListener('change',layoutAccount);mobileButton.onclick=()=>{if(!accountDialog.open)accountDialog.showModal()};layoutAccount();
+mobileButton.hidden=false;accountDialog.append(root,closeAccount);
+mobileButton.onclick=()=>{if(!accountDialog.open)accountDialog.showModal()};
 const config={apiKey:'AIzaSyD4AOAFqUJtIKp4P_oBIxxqzQ52Ola3rnI',authDomain:'electric-cz.firebaseapp.com',projectId:'electric-cz',storageBucket:'electric-cz.firebasestorage.app',messagingSenderId:'294604689329',appId:'1:294604689329:web:5f53981b54a74b030bb790'};
 const base='https://www.gstatic.com/firebasejs/13.5.1/';
 let sdk,auth,db,user=null,ready=false,busy=false,timer,unsub,epoch=0,dirty=false,guest=null,active=false,remotePending=false;
