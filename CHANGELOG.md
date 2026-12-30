@@ -53,3 +53,8 @@
 
 ### v0.4.9 mobile layout fix
 - Keep both consent buttons visible; scroll privacy text independently. Refresh service worker cache.
+
+## v0.5.4
+- Four-language privacy policy and footer link.
+- Account deletion with confirmation, Google reauthentication, Firestore document and Firebase Auth deletion.
+- Deployment check: verify Firestore delete permission, test with a disposable account on two devices; server-side retention and stale-client protection require backend review.
