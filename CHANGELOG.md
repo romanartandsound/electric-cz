@@ -1,3 +1,8 @@
+## v0.5.2
+- Calculator navigation icon.
+- Accent-colored electrical symbols in theory.
+- Compact mobile account button and localized account dialog; desktop account panel retained.
+
 # v0.5.1
 - Localized account controls and status messages (UA/CZ/EN/RU).
 - Formula-specific calculators for all 11 existing lessons; responsive formula grid.
