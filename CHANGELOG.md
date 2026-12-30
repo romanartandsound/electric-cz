@@ -1,3 +1,10 @@
+# v0.5.1
+- Localized account controls and status messages (UA/CZ/EN/RU).
+- Formula-specific calculators for all 11 existing lessons; responsive formula grid.
+- Progress matrix and desktop category totals.
+- Updated offline cache; existing storage keys retained.
+- Live Firebase and device layout testing still required.
+
 # v0.5.0 — sync preview
 - Optional Google sign-in and Firestore progress union, local guest mode and account reset.
 - Live Firebase and cross-device testing required before production release.
