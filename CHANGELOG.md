@@ -1,3 +1,10 @@
+## v0.5.6
+
+- Added localized top return links to privacy policy.
+- Added manifest description, stable ID, orientation and desktop and mobile screenshots.
+- Added favicon and improved offline navigation with URL parameters.
+- Preserved existing service worker update flow and account/progress storage.
+
 ## v0.5.5
 - Four-language privacy policy: horizontal language navigation, contents, expandable sections, print and inherited theme.
 - Clarified supplementary educational purpose, voluntary sign-in, security, children and contact.

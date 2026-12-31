@@ -1,1 +1,40 @@
-{"name":"Electric CZ","short_name":"Electric CZ","start_url":"./","scope":"./","display":"standalone","background_color":"#0B1628","theme_color":"#0B1628","icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png"}]}
+{
+  "name": "Electric CZ",
+  "short_name": "Electric CZ",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0B1628",
+  "theme_color": "#0B1628",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "id": "/electric-cz/",
+  "description": "Multilingual supplementary learning app for electrical engineering and technical Czech: theory, exercises, tests, glossary and calculators.",
+  "orientation": "any",
+  "screenshots": [
+    {
+      "src": "screenshot-desktop.png",
+      "sizes": "1205x898",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Electric CZ desktop lesson"
+    },
+    {
+      "src": "screenshot-mobile.png",
+      "sizes": "945x1854",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Electric CZ mobile lesson"
+    }
+  ]
+}
