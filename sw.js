@@ -1,4 +1,4 @@
-const CACHE = 'electric-cz-v0506';
+const CACHE = 'electric-cz-v0507';
 const FILES = ['./','./index.html','./privacy.html','./style.css','./app.js','./analytics.js','./sync.js','./manifest.json','./icon-192.png','./icon-512.png','./favicon.ico'];
 const ROOT = new URL('./', self.location.href);
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(url => new Request(url, {cache:'reload'}))))));
