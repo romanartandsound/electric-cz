@@ -1,3 +1,8 @@
+## v0.5.5
+- Four-language privacy policy: horizontal language navigation, contents, expandable sections, print and inherited theme.
+- Clarified supplementary educational purpose, voluntary sign-in, security, children and contact.
+- Updated offline cache; existing learning and sync code unchanged.
+
 ## v0.5.3
 - Compact desktop account button above language and theme controls; existing localized dialog reused.
 - Desktop footer information and cookies left, update check right.
